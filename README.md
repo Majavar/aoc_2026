@@ -8,3 +8,12 @@ How to launch:
 ```sh
 ./day_01/{answer.sh,input}
 ```
+
+## Day 02
+Language: Scratch
+
+How to launch:
+* Load program
+* In the first block `set program to` copy your input
+* Click on the green flag
+
