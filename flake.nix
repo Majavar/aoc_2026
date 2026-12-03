@@ -23,6 +23,7 @@
         devShells.default = mkShell.override { stdenv = stdenvNoCC; } {
           buildInputs = [
             jq
+            swi-prolog
           ];
         };
       }

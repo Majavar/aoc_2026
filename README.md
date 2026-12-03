@@ -17,3 +17,10 @@ How to launch:
 * In the first block `set program to` copy your input
 * Click on the green flag
 
+## Day 03
+Language: Prolog
+
+How to launch:
+```sh
+swipl ./day_03/{answer.pl,input}
+```
