@@ -24,3 +24,11 @@ How to launch:
 ```sh
 swipl ./day_03/{answer.pl,input}
 ```
+
+## Day 04
+Language: Clojure
+
+How to launch:
+```sh
+clojure -M ./day_04/{answer.clj,input}
+```
