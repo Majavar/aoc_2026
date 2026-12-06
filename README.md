@@ -32,3 +32,13 @@ How to launch:
 ```sh
 clojure -M ./day_04/{answer.clj,input}
 ```
+
+## Day 05
+Langage: raku
+
+How to launch
+```sh
+raku ./day_05/{answer.raku,input}
+```
+
+Note: Perf should be greatly improved it parsing the rules once only.

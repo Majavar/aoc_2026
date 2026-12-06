@@ -24,6 +24,7 @@
           buildInputs = [
             clojure
             jq
+            rakudo
             swi-prolog
           ];
         };
