@@ -42,3 +42,19 @@ raku ./day_05/{answer.raku,input}
 ```
 
 Note: Perf should be greatly improved it parsing the rules once only.
+
+## Day 06
+Language: bash
+
+How to launch
+```sh
+./day_06/{answer.sh,input}
+```
+
+## Day 07
+Language: TBD
+
+How to launch
+```sh
+XXX ./day_07/{answer.sh,input}
+```
