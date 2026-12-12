@@ -25,6 +25,7 @@
             clojure
             jq
             rakudo
+            rust
             swi-prolog
           ];
         };

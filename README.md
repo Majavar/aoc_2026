@@ -52,9 +52,10 @@ How to launch
 ```
 
 ## Day 07
-Language: TBD
+Language: Rust
 
 How to launch
 ```sh
-XXX ./day_07/{answer.sh,input}
+cd day_07
+cargo run --release -- input
 ```
